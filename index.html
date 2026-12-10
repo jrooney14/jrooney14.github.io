@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Vero21 is an independent marketing studio helping East Coast businesses and creators build a sharper presence and lasting momentum.">
+  <title>Vero21 — Make your next move matter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italianno&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#f5f2ed;--muted:#aaa8a8;--bg:#090a0d;--panel:#111216;--line:rgba(255,255,255,.12);--lime:#d5ff5f;--pink:#ff7499;--serif:'Italianno',cursive;--sans:'DM Sans',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}::selection{background:var(--lime);color:#10110c}.wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}.grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E")}
+    .nav{height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:10}.brand{font-size:21px;font-weight:700;letter-spacing:-1.2px}.brand span{color:var(--lime)}.navlinks{display:flex;gap:34px;align-items:center;font-size:12px;color:#d0ced0}.navlinks a:hover{color:var(--lime)}.nav-cta{border:1px solid var(--line);border-radius:99px;padding:12px 18px!important;color:var(--ink)!important;transition:.2s}.nav-cta:hover{background:var(--lime);border-color:var(--lime);color:#111!important}.menu{display:none;background:none;border:0;color:var(--ink);font-size:23px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.13fr .87fr;align-items:center;position:relative;padding:88px 0 94px;overflow:hidden}.hero:before{content:"";position:absolute;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,rgba(199,255,83,.13),rgba(255,116,153,.07) 35%,transparent 70%);right:-120px;top:25px;filter:blur(20px)}.eyebrow{display:flex;gap:10px;align-items:center;color:var(--lime);font-size:10px;text-transform:uppercase;letter-spacing:2.4px;font-weight:700}.dot{width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime)}h1{font-size:clamp(62px,8vw,112px);line-height:.91;letter-spacing:-7px;margin:28px 0 25px;font-weight:600;max-width:700px}h1 em{font-family:var(--serif);font-weight:400;color:var(--lime);font-size:1.13em;letter-spacing:-3px;display:inline-block;transform:rotate(-5deg);margin-left:8px}.hero-copy{max-width:460px;color:#b6b4b5;font-size:15px;line-height:1.8}.hero-actions{display:flex;align-items:center;gap:22px;margin-top:32px}.button{background:var(--lime);color:#11130a;border:0;border-radius:99px;padding:16px 23px;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:14px;transition:transform .2s,box-shadow .2s}.button:hover{transform:translateY(-3px);box-shadow:0 12px 36px #d5ff5f33}.text-link{font-size:12px;color:#ddd}.text-link:hover{color:var(--lime)}.hero-art{height:460px;position:relative;display:grid;place-items:center}.orbit{width:370px;height:370px;border-radius:50%;border:1px solid rgba(255,255,255,.12);position:absolute;transform:rotate(-23deg)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.1);border-radius:50%;inset:30px -20px;transform:rotate(63deg)}.orbit:after{inset:70px -40px;transform:rotate(-38deg)}.orb{position:absolute;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 33% 28%,#f3ffb5 0,#d5ff5f 10%,#8ab529 36%,#243013 68%,#0a0c08 78%);box-shadow:inset -26px -28px 46px #0009,0 0 80px #d5ff5f32;animation:float 6s ease-in-out infinite}.orb:after{content:"";position:absolute;inset:20px 29px;border-radius:50%;border:1px solid #f3ffb55c;transform:rotate(-30deg) scaleY(.46)}.spark{position:absolute;background:var(--pink);border-radius:50%;width:9px;height:9px;box-shadow:0 0 22px var(--pink)}.spark.one{top:68px;right:82px}.spark.two{left:63px;bottom:84px;width:5px;height:5px;background:var(--lime);box-shadow:0 0 18px var(--lime)}.art-tag{position:absolute;right:0;bottom:56px;border:1px solid var(--line);background:#111216bd;backdrop-filter:blur(12px);padding:13px 16px;border-radius:12px;font-size:10px;color:#d8d7d4;letter-spacing:.4px}.art-tag b{color:var(--lime);font-weight:600}
+    .marquee{border-block:1px solid var(--line);overflow:hidden;padding:19px 0;color:#c5c2c2;font-size:10px;text-transform:uppercase;letter-spacing:2px;white-space:nowrap}.marquee-inner{display:flex;justify-content:space-around;align-items:center;gap:30px}.marquee b{color:var(--lime);font-size:15px}
+    section{scroll-margin-top:80px}.section{padding:112px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:44px}.kicker{font-size:10px;letter-spacing:2.2px;text-transform:uppercase;color:var(--pink);font-weight:700}h2{font-size:clamp(38px,5vw,66px);line-height:1;letter-spacing:-3.5px;margin:17px 0 0;font-weight:500}h2 em{font-family:var(--serif);font-size:1.15em;color:var(--lime);font-weight:400;letter-spacing:-1px}.section-intro{max-width:355px;color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 4px}.services{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:18px;overflow:hidden}.service{padding:28px 24px 30px;min-height:235px;border-right:1px solid var(--line);background:linear-gradient(145deg,#15161b,#0d0e11);transition:.25s}.service:last-child{border:0}.service:hover{background:linear-gradient(145deg,#22251a,#111216);transform:translateY(-4px)}.service-num{font-size:10px;color:var(--lime);letter-spacing:1px}.service-icon{font-size:23px;margin:24px 0 14px;color:var(--pink)}.service h3{font-size:16px;font-weight:500;margin:0 0 10px}.service p{font-size:11px;line-height:1.7;color:var(--muted);margin:0}
+    .audience{background:#0d0e11;border-block:1px solid var(--line)}.audience-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}.audience-copy p{color:var(--muted);font-size:13px;line-height:1.8;max-width:370px;margin-top:22px}.audience-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.audience-card{border:1px solid var(--line);border-radius:14px;padding:23px;background:#111216;min-height:124px;transition:.2s}.audience-card:hover{border-color:#d5ff5f66}.audience-card span{display:block;font-size:9px;color:var(--pink);letter-spacing:1.7px;text-transform:uppercase;margin-bottom:13px}.audience-card strong{font-size:17px;font-weight:500;letter-spacing:-.4px}
+    .approach{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start}.approach .large{font-size:clamp(27px,4vw,45px);line-height:1.15;letter-spacing:-1.9px;margin:0;max-width:500px}.approach .large em{font-family:var(--serif);color:var(--pink);font-size:1.25em;font-weight:400}.steps{border-top:1px solid var(--line)}.step{display:grid;grid-template-columns:40px 1fr;gap:15px;padding:21px 0;border-bottom:1px solid var(--line)}.step-num{font-size:10px;color:var(--lime);padding-top:3px}.step h3{margin:0 0 6px;font-size:14px;font-weight:500}.step p{margin:0;font-size:11px;line-height:1.7;color:var(--muted)}
+    .contact{padding:0 0 100px}.contact-box{position:relative;overflow:hidden;border:1px solid #ffffff20;border-radius:22px;padding:62px;display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;background:radial-gradient(ellipse at 0 100%,#d5ff5f13,transparent 45%),radial-gradient(ellipse at 100% 0,#ff749912,transparent 48%),#111216}.contact-box:after{content:"21";position:absolute;left:37%;bottom:-117px;font-size:340px;line-height:1;font-weight:700;color:#ffffff04;pointer-events:none}.contact-copy,.form{position:relative;z-index:1}.contact-copy h2{font-size:clamp(43px,5vw,66px)}.contact-copy p{color:var(--muted);font-size:12px;line-height:1.8;max-width:315px;margin-top:20px}.contact-note{margin-top:30px;color:#d2d0d0;font-size:11px}.contact-note b{color:var(--lime);font-weight:500}.form{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:center}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}.field label{font-size:9px;color:#bdbbbc;letter-spacing:.7px}.field input,.field textarea,.field select{background:#090a0d;border:1px solid #ffffff18;border-radius:8px;padding:13px;color:var(--ink);outline:none;font-size:11px}.field input:focus,.field textarea:focus,.field select:focus{border-color:#d5ff5f99}.field textarea{resize:vertical;min-height:82px}.field select{color:#bdbbbc}.form .button{justify-content:center;cursor:pointer;grid-column:1/-1;margin-top:3px}.form-status{grid-column:1/-1;color:var(--muted);font-size:10px;line-height:1.6;min-height:15px;margin:0}.footer{border-top:1px solid var(--line);padding:25px 0 33px;display:flex;justify-content:space-between;align-items:center;color:#898789;font-size:10px}.footer .brand{color:var(--ink);font-size:17px}.footer a:hover{color:var(--lime)}.footer-right{display:flex;gap:22px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr .75fr;min-height:600px}.hero-art{transform:scale(.78);transform-origin:center}.services{grid-template-columns:1fr 1fr}.service:nth-child(2){border-right:0}.service:nth-child(-n+2){border-bottom:1px solid var(--line)}.audience-grid{gap:45px}.approach{gap:50px}.contact-box{padding:42px;gap:35px}}
+    @media(max-width:620px){.wrap{width:min(100% - 36px,480px)}.nav{height:70px}.navlinks{display:none;position:absolute;top:69px;left:-18px;right:-18px;padding:22px;background:#0e0f12;border-bottom:1px solid var(--line);flex-direction:column;gap:20px}.navlinks.open{display:flex}.menu{display:block}.hero{display:block;padding:77px 0 34px;min-height:unset}.hero:before{right:-300px;top:150px}.hero-copy{font-size:13px;max-width:400px}h1{font-size:clamp(60px,15vw,88px);letter-spacing:-4.8px;margin:25px 0 20px}.hero-art{height:300px;transform:scale(.73);margin:-2px auto -24px}.orbit{width:330px;height:330px}.section{padding:78px 0}.section-head{display:block;margin-bottom:30px}.section-intro{margin-top:18px}.services{grid-template-columns:1fr 1fr}.service{padding:20px 16px;min-height:215px}.service-icon{margin:21px 0 12px}.audience-grid,.approach{grid-template-columns:1fr;gap:34px}.audience-list{gap:9px}.audience-card{padding:18px;min-height:112px}.audience-card strong{font-size:15px}.approach .large{font-size:35px}.contact{padding-bottom:60px}.contact-box{padding:31px 22px;grid-template-columns:1fr;gap:30px}.contact-box:after{left:auto;right:-5px;bottom:-85px;font-size:240px}.contact-copy h2{font-size:48px}.form{gap:12px}.footer{align-items:flex-start;gap:18px;flex-wrap:wrap}.footer-right{width:100%;gap:18px}.marquee-inner{justify-content:flex-start;animation:scroll 20s linear infinite;min-width:max-content}@keyframes scroll{to{transform:translateX(-35%)}}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="wrap nav">
+    <a class="brand" href="#top" aria-label="Vero21 home">VERO<span>21</span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#services">What we do</a><a href="#who">Who we help</a><a href="#approach">Our approach</a><a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+  <main id="top">
+    <div class="wrap hero">
+      <div class="hero-copy-block">
+        <div class="eyebrow"><span class="dot"></span> Independent marketing studio · East Coast</div>
+        <h1>Make your<br>next move <em>matter.</em></h1>
+        <p class="hero-copy">Good businesses deserve to be impossible to ignore. Vero21 brings thoughtful strategy and fresh creative to the brands building what’s next.</p>
+        <div class="hero-actions"><a class="button" href="#contact">Let’s build momentum <span aria-hidden="true">↗</span></a><a class="text-link" href="#services">Explore Vero21 ↓</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="orb"></div><i class="spark one"></i><i class="spark two"></i><div class="art-tag"><b>STRATEGY × CREATIVE</b><br>Built for what’s next</div></div>
+    </div>
+    <div class="marquee"><div class="wrap marquee-inner"><span>Small business energy</span><b>✳</b><span>Big picture thinking</span><b>✳</b><span>Built for real people</span><b>✳</b><span>East Coast roots</span><b>✳</b><span>Made to move</span></div></div>
+    <section class="section wrap" id="services">
+      <div class="section-head reveal"><div><div class="kicker">The good stuff</div><h2>From first spark<br>to <em>full momentum.</em></h2></div><p class="section-intro">The right marketing makes every touchpoint feel like you—and gives people a reason to choose you.</p></div>
+      <div class="services reveal">
+        <article class="service"><div class="service-num">01 / DIRECTION</div><div class="service-icon">✳</div><h3>Brand & strategy</h3><p>Find your point of view, sharpen your message, and build a plan with purpose.</p></article>
+        <article class="service"><div class="service-num">02 / PRESENCE</div><div class="service-icon">◌</div><h3>Social & content</h3><p>Show up with a consistent voice and creative people want to spend time with.</p></article>
+        <article class="service"><div class="service-num">03 / DISCOVERY</div><div class="service-icon">↗</div><h3>Digital campaigns</h3><p>Connect the dots across your digital presence and turn attention into action.</p></article>
+        <article class="service"><div class="service-num">04 / MOMENTUM</div><div class="service-icon">✷</div><h3>Growth support</h3><p>Keep learning, keep refining, and make your next chapter count.</p></article>
+      </div>
+    </section>
+    <section class="section audience" id="who"><div class="wrap audience-grid">
+      <div class="audience-copy reveal"><div class="kicker">Good company</div><h2>For the people<br>who <em>make it happen.</em></h2><p>Vero21 partners with ambitious teams and talent who care about what they put into the world.</p></div>
+      <div class="audience-list reveal"><div class="audience-card"><span>01 · Care</span><strong>Dental practices</strong></div><div class="audience-card"><span>02 · Wellbeing</span><strong>Medical practices</strong></div><div class="audience-card"><span>03 · Gather</span><strong>Restaurants</strong></div><div class="audience-card"><span>04 · Create</span><strong>Influencers & creators</strong></div></div>
+    </div></section>
+    <section class="section wrap" id="approach"><div class="approach">
+      <div class="reveal"><div class="kicker">A little less noise</div><p class="large">Marketing should feel like <em>you</em>—only clearer, more confident, and ready for what’s next.</p></div>
+      <div class="steps reveal"><div class="step"><div class="step-num">01</div><div><h3>Get to know the real you</h3><p>We start with your goals, your people, and what makes your business different.</p></div></div><div class="step"><div class="step-num">02</div><div><h3>Make a plan that fits</h3><p>Clear priorities and creative direction, shaped around where you want to go.</p></div></div><div class="step"><div class="step-num">03</div><div><h3>Keep the good going</h3><p>Build consistency, learn what resonates, and make smart moves as you grow.</p></div></div></div>
+    </div></section>
+    <section class="contact wrap" id="contact"><div class="contact-box reveal">
+      <div class="contact-copy"><div class="kicker">Your move</div><h2>Let’s make<br>something <em>happen.</em></h2><p>Tell us a little about your business and what you’re building. We’ll take it from there.</p><div class="contact-note"><b>East Coast based.</b><br>Here for the next big thing.</div></div>
+      <form class="form" id="lead-form">
+        <div class="field"><label for="name">YOUR NAME</label><input id="name" name="name" autocomplete="name" placeholder="Jane Smith" required></div>
+        <div class="field"><label for="business">BUSINESS / BRAND</label><input id="business" name="business" placeholder="Your business" required></div>
+        <div class="field"><label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        <div class="field"><label for="type">I’M A...</label><select id="type" name="type"><option>Dental practice</option><option>Medical practice</option><option>Restaurant</option><option>Influencer / creator</option><option>Other business</option></select></div>
+        <div class="field full"><label for="message">WHAT ARE YOU LOOKING TO GROW?</label><textarea id="message" name="message" placeholder="A few words about your goals..."></textarea></div>
+        <button class="button" type="submit">Start the conversation <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="form-status" aria-live="polite">Submissions open an email draft addressed to Vero21.</p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#top">VERO<span>21</span></a><span>Independent marketing studio · East Coast</span><div class="footer-right"><a href="#services">Services</a><a href="#contact">Contact</a><span>© <span id="year"></span> Vero21</span></div></footer>
+  <script>
+    // Replace this address with the inbox where you want to receive inquiries.
+    const CONTACT_EMAIL = "YOUR_EMAIL_HERE";
+    const form = document.getElementById("lead-form");
+    const status = document.getElementById("form-status");
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (CONTACT_EMAIL === "YOUR_EMAIL_HERE") {
+        status.textContent = "Before publishing, add your contact email in index.html (CONTACT_EMAIL) so inquiries reach you.";
+        status.style.color = "#ff9bb4";
+        return;
+      }
+      const data = new FormData(form);
+      const subject = encodeURIComponent(`Vero21 website inquiry — ${data.get("business")}`);
+      const body = encodeURIComponent(`Name: ${data.get("name")}\nBusiness: ${data.get("business")}\nEmail: ${data.get("email")}\nType: ${data.get("type")}\n\nGoals:\n${data.get("message")}`);
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const menu = document.getElementById("menu"), navlinks = document.getElementById("navlinks");
+    menu.addEventListener("click", () => { const open = navlinks.classList.toggle("open"); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "×" : "☰"; });
+    navlinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => { navlinks.classList.remove("open"); menu.setAttribute("aria-expanded", "false"); menu.textContent = "☰"; }));
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } }), {threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
